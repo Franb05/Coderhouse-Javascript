@@ -1,5 +1,3 @@
-# FB Game Store
-
 ## Evolución: Pre-Entrega 6 a Pre-Entrega 7
 
 FB Game Store es "mi tienda", y esto forma parte de un simulador de stock de una tienda de videojuegos y tecnología, desarrollado con JavaScript.
