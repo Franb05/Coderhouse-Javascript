@@ -1,5 +1,3 @@
-// Modelado: clase y datos
-
 const stockMaximo = 10;
 
 // Valida la cantidad de una venta
