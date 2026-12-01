@@ -1,0 +1,128 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eef1f6;
+    color: #222;
+}
+
+header {
+    background-color: #2d3a8c;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+.tarjeta {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.formulario {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.formulario input {
+    flex: 1;
+    min-width: 140px;
+}
+
+#input-buscador {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2d3a8c;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1f2a66;
+}
+
+.producto {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.producto h3 {
+    margin: 0 0 5px 0;
+}
+
+.producto p {
+    margin: 2px 0;
+}
+
+.acciones {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-eliminar {
+    background-color: #c0392b;
+}
+
+.btn-eliminar:hover {
+    background-color: #922b21;
+}
+
+.mensaje-ok {
+    color: #1e7a3c;
+    font-weight: bold;
+}
+
+.mensaje-error {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+#valor-inventario {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.filtros {
+    margin-bottom: 15px;
+}
+
+.input-cantidad {
+    width: 70px;
+}
+
+.acciones {
+    align-items: center;
+}

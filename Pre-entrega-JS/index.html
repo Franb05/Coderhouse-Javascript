@@ -4,13 +4,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <title>FB Game Store</title>
+    <link rel="stylesheet" href="style/style.css">
     <script src="js/main.js" defer></script>
-
-    <title>Validador de Stock</title>
 </head>
 
 <body>
+
+    <header>
+        <h1>FB Game Store</h1>
+    </header>
+
+    <main>
+
+        <section class="tarjeta">
+            <h2>Agregar producto</h2>
+
+            <div class="formulario">
+                <input type="text" id="input-nombre" placeholder="Nombre">
+                <input type="number" id="input-precio" placeholder="Precio">
+                <input type="number" id="input-stock" placeholder="Stock">
+                <button id="btn-agregar">+ Agregar</button>
+            </div>
+
+            <p id="mensaje"></p>
+        </section>
+
+        <section class="tarjeta">
+            <h2>Stock</h2>
+
+            <input type="text" id="input-buscador" placeholder="Buscar producto por nombre">
+
+            <div class="formulario filtros">
+                <input type="text" id="input-id" placeholder="ID (ejemplo: A2)">
+                <button id="btn-buscar-id">Buscar por ID</button>
+                <input type="number" id="input-precio-minimo" placeholder="Precio mínimo">
+                <button id="btn-filtrar">Filtrar por precio</button>
+            </div>
+
+            <div id="contenedor-productos"></div>
+
+            <p id="valor-inventario"></p>
+        </section>
+
+    </main>
 
 </body>
 
