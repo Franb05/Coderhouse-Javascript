@@ -1,5 +1,3 @@
-const stockMaximo = 10;
-
 // Valida la cantidad de una venta
 function validarDatos(stock, cantidadSolicitada) {
     if (cantidadSolicitada <= 0 || cantidadSolicitada > stock || cantidadSolicitada % 1 !== 0) {
